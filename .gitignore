@@ -1,0 +1,6 @@
+/miglock
+*.exe
+*.out
+coverage.out
+report.html
+.DS_Store
